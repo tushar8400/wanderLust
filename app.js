@@ -147,7 +147,9 @@ app.use((err, req, res, next) => {
     res.render("error.ejs", { message });
 });
 
-
+app.get("/", (req, res) => {
+  res.send("Server is running 🚀");
+});
 
 app.listen(port, () => {
     console.log(`app is listening on port${port}`);
