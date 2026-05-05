@@ -148,7 +148,7 @@ app.use((err, req, res, next) => {
 });
 
 app.get("/", (req, res) => {
-  res.render("listings/index");
+  res.render("listing/index");
 });
 
 app.listen(port, () => {
