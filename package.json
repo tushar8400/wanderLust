@@ -1,8 +1,8 @@
 {
-  {
+  
     "engine":{
          "node":"22.18.0"
-    }
+    
   },
   "dependencies": {
     "@maplibre/maplibre-gl-geocoder": "^1.9.4",
