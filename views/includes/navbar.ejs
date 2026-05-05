@@ -1,0 +1,26 @@
+<nav class="navbar navbar-expand-md bg-body-light sticky-top">
+    <div class="container-fluid ">
+        <a class="navbar-brand" href="#" ><i class="fa-regular fa-compass">Airbnb</i></a>
+        <button class="navbar-toggler " type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav margins ">
+                <a class="nav-link active" aria-current="page" href="/listing" >Explore</a>
+                <!-- <a class="nav-link" href="/listing">All Listing</a> -->
+                
+            </div>
+        </div>
+           <div class="navbar-nav margins ">
+            <a class="nav-link" href="listing/new">Become a host</a>            
+            <% if(!currUser) { %>
+                <a class="nav-link active" aria-current="page" href="/Signup" ><b>SignUp  </b></a>
+                <a class="nav-link" href="/login"><b>logIn</b></a>
+                <% } %>
+            <% if(currUser) { %>
+                <a class="nav-link" href="logout">logOut</a>
+             <% } %>            
+            </div>
+    </div> 
+</nav>
